@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#38122e" />
+    <title>After Hours — LAWERYHAN</title>
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="./fonts/dm-sans-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="./fonts/baskervville-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script type="module" crossorigin src="./assets/index-D4jP_aDB.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/layout-DKK_IlJO.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-8EUEMytx.css">
+  </head>
+  <body>
+    <main id="museum" data-room="home">
+      <div id="stage" role="group" aria-label="Gallery"></div>
+      <div id="exhibits" role="group" aria-label="Works in the room"></div>
+      <div id="notice" role="status" hidden>Image unavailable</div>
+      <header>
+        <a id="home" href="#/" aria-label="After Hours home"
+          ><span class="artist">LAWERYHAN</span><span class="mark">After <i>Hours</i></span></a
+        >
+        <nav aria-label="Museum">
+          <button id="works" aria-haspopup="dialog">Works</button>
+          <button id="about" aria-haspopup="dialog">About</button>
+          <button id="sound" aria-pressed="false">Sound off</button>
+        </nav>
+      </header>
+      <footer>
+        <div class="caption">
+          <h1 aria-label="After Hours"><span>A<b>f</b>ter</span> <i>Hours</i></h1>
+          <button id="feature" aria-live="polite">
+            <span class="counter"></span><span class="title"></span>
+          </button>
+          <button id="label" aria-live="polite">
+            <span class="category"></span><i class="title"></i>
+          </button>
+        </div>
+        <div class="steps">
+          <button id="prev" aria-label="Previous"><span class="arrow"></span></button>
+          <span class="hint">Drag to walk</span>
+          <span class="room-count"></span>
+          <button id="next" aria-label="Next"><span class="arrow"></span></button>
+        </div>
+      </footer>
+    </main>
+    <div id="viewer" hidden></div>
+    <dialog id="pages" aria-labelledby="page-title">
+      <div class="page-nav"><span id="page-title">Works</span><button id="close">Close</button></div>
+      <div id="index"></div>
+      <section id="profile" aria-labelledby="artist-name" hidden>
+        <div class="artist-copy">
+          <h2 id="artist-name">LAWERYHAN</h2>
+          <p>Artist</p>
+          <address>
+            <div class="artist-contact" id="artist-x"><span>X</span><i>Not listed</i></div>
+            <div class="artist-contact" id="artist-email"><span>Email</span><i>Not listed</i></div>
+          </address>
+        </div>
+      </section>
+      <div class="imprint">After <i>Hours</i></div>
+    </dialog>
+  </body>
+</html>

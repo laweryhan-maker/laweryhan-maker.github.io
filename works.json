@@ -1,0 +1,571 @@
+[
+  {
+    "id": "cc",
+    "room": "01",
+    "title": "2 More Seconds",
+    "duration": "29 s",
+    "description": "A Detroit No. 2 jersey hangs beside an old television. The game rewinds. A basketball sets a chain of levers, videotapes and springs in motion across an empty gym.",
+    "media": "video",
+    "src": "./art/cc/cc.mp4",
+    "ratio": 1.7777777777777777,
+    "alt": "The orange S.T. Charge for Cade Cunningham against a red number two.",
+    "cover": "./art/cc/cover.webp",
+    "thumbnail": "./art/cc/small.webp",
+    "gallery": [
+      {
+        "src": "./art/cc/still-1.webp",
+        "alt": "The shoe hangs in midair above the hardwood."
+      },
+      {
+        "src": "./art/cc/still-2.webp",
+        "alt": "A Detroit jersey and a game playing on a small television."
+      },
+      {
+        "src": "./art/cc/still-3.webp",
+        "alt": "Warm light on the textured gold swoosh and orange mesh."
+      },
+      {
+        "src": "./art/cc/still-4.webp",
+        "alt": "A single kernel of popcorn rests on a red foam hand."
+      },
+      {
+        "src": "./art/cc/still-5.webp",
+        "alt": "The basketball falls through the hoop."
+      }
+    ],
+    "preview": false
+  },
+  {
+    "id": "wild",
+    "room": "01",
+    "title": "Wild in Every Form",
+    "duration": "50 s",
+    "src4k": "./art/wild/wild-4k.mp4",
+    "triptych": true,
+    "description": "A leopard crosses a pool of light. Its coat turns to wire, liquid metal, ink and woven thread. Through each change, the rhythm of its stride holds.",
+    "media": "video",
+    "src": "./art/wild/wild.mp4",
+    "ratio": 1.7777777777777777,
+    "alt": "A black leopard leaps past a red sun and a blue diagonal.",
+    "cover": "./art/wild/cover.webp",
+    "thumbnail": "./art/wild/small.webp",
+    "gallery": [
+      {
+        "src": "./art/wild/still-1.webp",
+        "alt": "A leopard running through a pool of light."
+      },
+      {
+        "src": "./art/wild/still-2.webp",
+        "alt": "A network of blue points follows the shape of the leopard."
+      },
+      {
+        "src": "./art/wild/still-3.webp",
+        "alt": "Graphic close-up of the leopard in red, blue and black."
+      },
+      {
+        "src": "./art/wild/still-4.webp",
+        "alt": "A brush-painted leopard against ink-wash mountains."
+      },
+      {
+        "src": "./art/wild/still-5.webp",
+        "alt": "Gold and indigo threads trace the body in flight."
+      }
+    ],
+    "preview": false
+  },
+  {
+    "id": "adidas",
+    "aliases": [
+      "stripes"
+    ],
+    "title": "Chinese New Year",
+    "client": "adidas",
+    "year": "2020",
+    "duration": "1 min",
+    "ratio": 1.7777777777777777,
+    "description": "The doors swing open on a New Year’s banquet. A toast sets the room in motion. Dancers trade steps, a ball flies through the crowd, and a row of fans snaps open on the beat.",
+    "room": "01",
+    "media": "video",
+    "src": "./art/adidas/adidas.mp4",
+    "preview": false,
+    "alt": "A dancer opens a red folding fan in the centre of the crowd.",
+    "cover": "./art/adidas/cover.webp",
+    "thumbnail": "./art/adidas/small.webp",
+    "gallery": [
+      {
+        "src": "./art/adidas/still-1.webp",
+        "alt": "Gold adidas emblems on the red doors of the banquet hall."
+      },
+      {
+        "src": "./art/adidas/still-2.webp",
+        "alt": "A guest raises his cup to the camera."
+      },
+      {
+        "src": "./art/adidas/still-3.webp",
+        "alt": "A DJ at the turntables under red lanterns."
+      },
+      {
+        "src": "./art/adidas/still-4.webp",
+        "alt": "A woman in a gold headdress holding a round embroidered fan."
+      },
+      {
+        "src": "./art/adidas/still-5.webp",
+        "alt": "A crowd surrounds the performers in the lantern-lit hall."
+      }
+    ]
+  },
+  {
+    "id": "meituan",
+    "aliases": [
+      "leopard"
+    ],
+    "title": "A Logo’s Farewell",
+    "client": "Meituan Waimai",
+    "year": "2021",
+    "duration": "2 min 19 s",
+    "ratio": 1.7777777777777777,
+    "description": "A yellow shirt hangs above the rooftops. On the day Meituan changes its logo, the kangaroo on the shirt looks back on six years of deliveries and the lives it glimpsed at the door.",
+    "room": "01",
+    "media": "video",
+    "src": "./art/meituan/meituan.mp4",
+    "preview": false,
+    "alt": "A yellow Meituan shirt hanging against the evening skyline.",
+    "cover": "./art/meituan/cover.webp",
+    "thumbnail": "./art/meituan/small.webp",
+    "gallery": [
+      {
+        "src": "./art/meituan/still-1.webp",
+        "alt": "A couple lying side by side on a checked bedspread."
+      },
+      {
+        "src": "./art/meituan/still-2.webp",
+        "alt": "A father carrying a box towards a child at a desk."
+      },
+      {
+        "src": "./art/meituan/still-3.webp",
+        "alt": "A woman in a red sweater reading a slip of paper."
+      },
+      {
+        "src": "./art/meituan/still-4.webp",
+        "alt": "A woman turns in the light of an open refrigerator."
+      },
+      {
+        "src": "./art/meituan/still-5.webp",
+        "alt": "A courier riding through the city with the new logo on his delivery box."
+      }
+    ]
+  },
+  {
+    "id": "tmall",
+    "aliases": [
+      "cup"
+    ],
+    "title": "26 Lines for Women",
+    "client": "Tmall Super Brand Day",
+    "year": "2021",
+    "duration": "2 min 5 s",
+    "ratio": 0.5625,
+    "description": "A dancer lifts the hem of her dress. A skateboarder steps into the light. From A to Z, twenty-six portraits form a poem for International Women’s Day.",
+    "room": "01",
+    "media": "video",
+    "src": "./art/tmall/tmall.mp4",
+    "preview": false,
+    "alt": "A skateboarder in silhouette beneath the title of the poem.",
+    "cover": "./art/tmall/cover.webp",
+    "thumbnail": "./art/tmall/small.webp",
+    "gallery": [
+      {
+        "src": "./art/tmall/still-1.webp",
+        "alt": "A woman in a white jacket under a strip of neon light."
+      },
+      {
+        "src": "./art/tmall/still-2.webp",
+        "alt": "A cheerleader against a glittering gold curtain."
+      },
+      {
+        "src": "./art/tmall/still-3.webp",
+        "alt": "A dancer turning in a pool of light."
+      },
+      {
+        "src": "./art/tmall/still-4.webp",
+        "alt": "A woman in yellow beside a red wall."
+      },
+      {
+        "src": "./art/tmall/still-5.webp",
+        "alt": "A skateboard rolling across a pale studio floor."
+      }
+    ]
+  },
+  {
+    "id": "nacre-01",
+    "room": "02",
+    "title": "NACRE 01",
+    "description": "Drag the pearl-white body to turn the car. Slide the copper control to scatter the shell into particles, then bring it back together. In Anatomy, select a component to move in closer.",
+    "media": "realtime",
+    "src": "./art/nacre-01/index.html",
+    "ratio": 1.7777777777777777,
+    "alt": "The body of an electric hypercar dissolves into white and copper particles.",
+    "cover": "./art/nacre-01/cover.webp",
+    "thumbnail": "./art/nacre-01/small.webp",
+    "gallery": [
+      {
+        "src": "./art/nacre-01/still-1.webp",
+        "alt": "Pearl-white bodywork curving around a copper blade."
+      },
+      {
+        "src": "./art/nacre-01/still-2.webp",
+        "alt": "The car midway between its outer shell and exposed cabin."
+      },
+      {
+        "src": "./art/nacre-01/still-3.webp",
+        "alt": "The steering wheel and two instrument dials in close-up."
+      },
+      {
+        "src": "./art/nacre-01/still-4.webp",
+        "alt": "An exposed chassis with the rear motors highlighted."
+      }
+    ],
+    "preview": false
+  },
+  {
+    "id": "star-sea",
+    "room": "02",
+    "title": "Star Sea",
+    "cover": "./art/star-sea.webp",
+    "media": "realtime",
+    "src": null,
+    "ratio": 1.7768331562167907,
+    "alt": "A luminous drop hangs over a midnight sea.",
+    "preview": true,
+    "description": "A spiral of light gathers in the upper left of the frame. A single drop hangs above the sea. Directly below it, a pool of light opens on the water.",
+    "gallery": [
+      {
+        "src": "./art/details/spiral.webp",
+        "alt": "A spiral of pale gold in a blue nebula."
+      },
+      {
+        "src": "./art/details/droplets.webp",
+        "alt": "Bright filaments fall from a cloud."
+      },
+      {
+        "src": "./art/details/light.webp",
+        "alt": "A reflection breaks the dark surface of the sea."
+      }
+    ]
+  },
+  {
+    "id": "spiral",
+    "room": "02",
+    "title": "Star Sea · Spiral",
+    "cover": "./art/details/spiral.webp",
+    "media": "image",
+    "src": null,
+    "ratio": 1.2628726287262872,
+    "alt": "A spiral of pale gold in a blue nebula.",
+    "preview": true,
+    "description": "Exhibition preview. A detail from Star Sea.",
+    "sample": true
+  },
+  {
+    "id": "tide",
+    "room": "02",
+    "title": "After Hours · Tide",
+    "cover": "./art/details/tide.webp",
+    "media": "image",
+    "src": null,
+    "ratio": 2.3393939393939394,
+    "alt": "Cobalt and turquoise brush strokes on the sea.",
+    "preview": true,
+    "description": "Exhibition preview. A detail from the After Hours entrance painting.",
+    "sample": true
+  },
+  {
+    "id": "light",
+    "room": "02",
+    "title": "Star Sea · Reflection",
+    "cover": "./art/details/light.webp",
+    "media": "image",
+    "src": null,
+    "ratio": 3.191011235955056,
+    "alt": "A reflection breaks the dark surface of the sea.",
+    "preview": true,
+    "description": "Exhibition preview. A detail from Star Sea.",
+    "sample": true
+  },
+  {
+    "id": "red-line",
+    "room": "03",
+    "title": "Red Line",
+    "duration": "1 min 36 s",
+    "featured": 1,
+    "ribbon": true,
+    "description": "Beneath a station clock, a queue follows a strip of red. A cleaner lifts one end off the floor. The people in line follow his hand.",
+    "media": "video",
+    "src": "./art/red-line/red-line.mp4",
+    "ratio": 1.7777777777777777,
+    "alt": "A cleaner raises a red strip under a clock as a queue bends forward.",
+    "cover": "./art/red-line/cover.webp",
+    "thumbnail": "./art/red-line/small.webp",
+    "gallery": [
+      {
+        "src": "./art/red-line/still-1.webp",
+        "alt": "Seen from above, the queue curls into a spiral."
+      },
+      {
+        "src": "./art/red-line/still-2.webp",
+        "alt": "Red Line poster. A man reaches beyond the queue for his hat."
+      },
+      {
+        "src": "./art/red-line/still-3.webp",
+        "alt": "A close-up of the cleaner among the commuters."
+      },
+      {
+        "src": "./art/red-line/still-4.webp",
+        "alt": "A hand reaching towards a hat on the other side of the line."
+      },
+      {
+        "src": "./art/red-line/still-5.webp",
+        "alt": "The line crosses a sunlit floor towards the cleaning cart."
+      }
+    ],
+    "preview": false
+  },
+  {
+    "id": "pu-hua",
+    "room": "03",
+    "title": "Pu Hua",
+    "duration": "25.5 s",
+    "description": "A spark skips across a field of blue. A sheep gives chase, drawing loose loops with its feet. As it tumbles onto its back, the sky lights up.",
+    "media": "video",
+    "src": "./art/pu-hua/pu-hua.mp4",
+    "ratio": 1.7777777777777777,
+    "alt": "A white sheep leaps over a red spark against deep ultramarine.",
+    "cover": "./art/pu-hua/cover.webp",
+    "thumbnail": "./art/pu-hua/small.webp",
+    "gallery": [
+      {
+        "src": "./art/pu-hua/still-1.webp",
+        "alt": "The sheep crouches beside the flickering spark."
+      },
+      {
+        "src": "./art/pu-hua/still-2.webp",
+        "alt": "A small figure at the end of a long looping trail."
+      },
+      {
+        "src": "./art/pu-hua/still-3.webp",
+        "alt": "The sheep floats on its back in the dark."
+      },
+      {
+        "src": "./art/pu-hua/still-4.webp",
+        "alt": "Red fireworks bloom above the sheep."
+      }
+    ],
+    "preview": false
+  },
+  {
+    "id": "post",
+    "room": "03",
+    "title": "Post",
+    "duration": "23 s",
+    "featured": 2,
+    "description": "A slice of cake, a jazz band, a sunset. One by one, the things people photograph disappear from the world and reappear on their screens.",
+    "media": "video",
+    "src": "./art/post/post.mp4",
+    "ratio": 1.7777777777777777,
+    "alt": "A monochrome crowd holds up phones showing a red sunset.",
+    "cover": "./art/post/cover.webp",
+    "thumbnail": "./art/post/small.webp",
+    "gallery": [
+      {
+        "src": "./art/post/still-1.webp",
+        "alt": "A red slice of cake appears on a phone at dinner."
+      },
+      {
+        "src": "./art/post/still-2.webp",
+        "alt": "A jazz band plays under stage lights."
+      },
+      {
+        "src": "./art/post/still-3.webp",
+        "alt": "A conductor raises a baton on an empty stage."
+      },
+      {
+        "src": "./art/post/still-4.webp",
+        "alt": "The vertical Post poster with a red sun above a crowd of phones."
+      },
+      {
+        "src": "./art/post/still-5.webp",
+        "alt": "The crowd compares captured sunsets on their phones."
+      }
+    ],
+    "preview": false
+  },
+  {
+    "id": "clock",
+    "room": "03",
+    "title": "Red Line · Clock",
+    "cover": "./art/details/clock.webp",
+    "media": "image",
+    "src": null,
+    "ratio": 2.1799163179916317,
+    "alt": "A clock hangs in an empty blue room.",
+    "preview": true,
+    "description": "Exhibition preview. A detail from the Red Line film still.",
+    "sample": true
+  },
+  {
+    "id": "ribbon",
+    "room": "03",
+    "title": "Red Line · Ribbon",
+    "cover": "./art/details/ribbon.webp",
+    "media": "image",
+    "src": null,
+    "ratio": 1.5017182130584192,
+    "alt": "A man holds the ribbon at the front of the queue.",
+    "preview": true,
+    "description": "Exhibition preview. A detail from the Red Line film still.",
+    "sample": true
+  },
+  {
+    "id": "flowers",
+    "room": "04",
+    "title": "Flowers from Friends",
+    "cover": "./art/flowers/sunflower.jpg",
+    "media": "image",
+    "src": "./art/flowers/sunflower.jpg",
+    "series": true,
+    "medium": "Six paintings on iPad",
+    "year": "Spring 2024",
+    "ratio": 1.4316546762589928,
+    "alt": "A sunflower among coral and cream blooms in a turquoise vase against a deep brown ground.",
+    "preview": false,
+    "description": "I was recovering from a serious illness at home in Beijing. Friends brought me flowers when they came to visit. I’d sit and paint them on my iPad as I admired them.",
+    "gallery": [
+      {
+        "src": "./art/flowers/pink.jpg",
+        "alt": "Pale pink lilies in a green glass vase, set just to the right of centre against plum."
+      },
+      {
+        "src": "./art/flowers/ochre.jpg",
+        "alt": "Loose white and yellow petals spilling over a narrow glass vase against burnt orange."
+      },
+      {
+        "src": "./art/flowers/green.jpg",
+        "alt": "Small pink and yellow flowers on long stems in a round, ribbed vase against deep green."
+      },
+      {
+        "src": "./art/flowers/lily.jpg",
+        "alt": "A single white lily with a luminous yellow-green centre fills the right side of a dark brown field."
+      },
+      {
+        "src": "./art/flowers/violet.jpg",
+        "alt": "Violet flowers on tall branching stems rise from a slender glass against dark teal."
+      }
+    ]
+  },
+  {
+    "id": "purple-vase",
+    "aliases": [
+      "untitled",
+      "green",
+      "tiles"
+    ],
+    "room": "04",
+    "title": "Still Life",
+    "cover": "./art/purple-vase/cover.jpg",
+    "thumbnail": "./art/purple-vase/small.jpg",
+    "media": "image",
+    "medium": "Oil painting",
+    "year": "July 2026",
+    "location": "Chengdu",
+    "src": "./art/purple-vase/full.jpg",
+    "ratio": 0.8,
+    "alt": "Pink flowers in a purple vase with two green fruits and an orange on a patterned cloth.",
+    "preview": false,
+    "gallery": [
+      {
+        "src": "./art/purple-vase/detail-1.jpg",
+        "alt": "Pink and cream petals at the meeting of two dark walls."
+      },
+      {
+        "src": "./art/purple-vase/detail-2.jpg",
+        "alt": "A green fruit against an orange diamond pattern, with the JIN signature below."
+      }
+    ]
+  },
+  {
+    "id": "mangoes",
+    "room": "04",
+    "title": "Still Life",
+    "cover": "./art/mangoes/cover.jpg",
+    "thumbnail": "./art/mangoes/small.jpg",
+    "media": "image",
+    "medium": "Oil painting",
+    "year": "April 2026",
+    "location": "Chengdu",
+    "description": "My mother-in-law came to Chengdu and bought a whole lot of mangoes.",
+    "src": "./art/mangoes/full.jpg",
+    "ratio": 2,
+    "alt": "A bowl of mangoes and a green book on a cloth printed with curling leaves. One yellow mango rests beside the bowl.",
+    "preview": false,
+    "gallery": [
+      {
+        "src": "./art/mangoes/detail-1.jpg",
+        "alt": "Yellow and green mangoes piled high in a shallow dish."
+      },
+      {
+        "src": "./art/mangoes/detail-2.jpg",
+        "alt": "White and dark blue circles on the cover of a green book."
+      }
+    ]
+  },
+  {
+    "id": "blue-lamp",
+    "room": "04",
+    "title": "Oil Sketch",
+    "cover": "./art/blue-lamp/cover.jpg",
+    "thumbnail": "./art/blue-lamp/small.jpg",
+    "media": "image",
+    "medium": "Oil painting",
+    "description": "A meal with friends at a Xinjiang restaurant inspired this sketch.",
+    "src": "./art/blue-lamp/full.jpg",
+    "ratio": 0.8,
+    "alt": "A blue and yellow pendant lamp hangs from a black chain beside a wall of greenery.",
+    "preview": false,
+    "gallery": [
+      {
+        "src": "./art/blue-lamp/detail-1.jpg",
+        "alt": "The scalloped blue edge of the lamp with a warm yellow light underneath."
+      },
+      {
+        "src": "./art/blue-lamp/detail-2.jpg",
+        "alt": "Black links of the chain against pale brushstrokes on the ceiling."
+      }
+    ]
+  },
+  {
+    "id": "distance",
+    "room": "04",
+    "title": "Distance",
+    "cover": "./art/distance/cover.jpg",
+    "thumbnail": "./art/distance/small.jpg",
+    "media": "image",
+    "medium": "Oil on canvas",
+    "year": "February 2026",
+    "status": "Collected",
+    "description": "Painted to welcome the Year of the Horse.",
+    "src": "./art/distance/full.jpg",
+    "ratio": 2,
+    "alt": "An orange horse and a blue horse rest their heads on each other’s backs under a crescent moon.",
+    "preview": false,
+    "gallery": [
+      {
+        "src": "./art/distance/detail-1.jpg",
+        "alt": "The overlapping necks of the two horses, outlined in black."
+      },
+      {
+        "src": "./art/distance/detail-2.jpg",
+        "alt": "A pale crescent moon above the blue horse’s back and green tail."
+      }
+    ]
+  }
+]

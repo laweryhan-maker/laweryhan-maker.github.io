@@ -228,7 +228,42 @@
     "preview": false
   },
   {
+    "id": "isobar",
+    "room": "02",
+    "title": "ISOBAR",
+    "description": "Follow the orange line from the glacier at 2,840 m to the summit at 5,680 m. Hold to send rain down the shoulder of the S–01 Alpine Shell, drag to shift the wind and brush snow from the hood.",
+    "media": "realtime",
+    "medium": "Interactive website",
+    "src": "./art/isobar/index.html",
+    "ratio": 1.7768331562167907,
+    "alt": "A climber in an orange shell looks across a snowbound ridge beneath the ISOBAR wordmark.",
+    "cover": "./art/isobar/cover.jpg",
+    "thumbnail": "./art/isobar/small.jpg",
+    "gallery": [
+      {
+        "src": "./art/isobar/still-1.jpg",
+        "alt": "Rain beads on the orange shoulder seam, catching the reflection of the mountains."
+      },
+      {
+        "src": "./art/isobar/still-2.jpg",
+        "alt": "A climber braces against the wind as spindrift crosses the ridge."
+      },
+      {
+        "src": "./art/isobar/still-3.jpg",
+        "alt": "Snow settles on the edge of the hood and across the climber’s goggles."
+      },
+      {
+        "src": "./art/isobar/still-4.jpg",
+        "alt": "The orange line ends at the summit marker above the clouds at 5,680 m."
+      }
+    ],
+    "preview": false
+  },
+  {
     "id": "star-sea",
+    "aliases": [
+      "spiral"
+    ],
     "room": "02",
     "title": "Star Sea",
     "cover": "./art/star-sea.webp",
@@ -252,19 +287,6 @@
         "alt": "A reflection breaks the dark surface of the sea."
       }
     ]
-  },
-  {
-    "id": "spiral",
-    "room": "02",
-    "title": "Star Sea · Spiral",
-    "cover": "./art/details/spiral.webp",
-    "media": "image",
-    "src": null,
-    "ratio": 1.2628726287262872,
-    "alt": "A spiral of pale gold in a blue nebula.",
-    "preview": true,
-    "description": "Exhibition preview. A detail from Star Sea.",
-    "sample": true
   },
   {
     "id": "tide",

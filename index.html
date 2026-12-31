@@ -6,6 +6,33 @@
     <meta name="theme-color" content="#38122e" />
     <title>After Hours — LAWERYHAN</title>
     <link rel="icon" href="data:," />
+    <link rel="preload" href="./works.json" as="fetch" crossorigin />
+    <script>
+      if (!location.hash || location.hash === '#/') {
+        for (const size of ['mini', 'layers']) {
+          const preload = document.createElement('link')
+          preload.rel = 'preload'
+          preload.as = 'image'
+          preload.href = './assets/home-' + size + '.webp'
+          preload.fetchPriority = size === 'mini' ? 'high' : 'low'
+          document.head.append(preload)
+        }
+      }
+    </script>
+    <script>{
+        const route = location.hash.slice(2)
+        const cover = {"01":"./assets/room-cc-3ede2ac11f3c.webp","01/cc":"./assets/room-cc-3ede2ac11f3c.webp","01/wild":"./assets/room-wild-2d6a0ef5ea8d.webp","01/adidas":"./art/adidas/cover.webp","01/meituan":"./art/meituan/cover.webp","01/tmall":"./art/tmall/cover.webp","02":"./assets/room-nacre-01-bcda5c0d0b34.webp","02/nacre-01":"./assets/room-nacre-01-bcda5c0d0b34.webp","02/isobar":"./assets/room-isobar-8741d8fae30d.webp","02/star-sea":"./assets/room-star-sea-e299eef4ec0e.webp","02/tide":"./assets/room-tide-7c2adc595981.webp","02/light":"./assets/room-light-97c6a2912b2b.webp","03":"./assets/room-red-line-0bbf07d4c2ab.webp","03/red-line":"./assets/room-red-line-0bbf07d4c2ab.webp","03/pu-hua":"./assets/room-pu-hua-28d24c73bb6b.webp","03/post":"./assets/room-post-c25477544f14.webp","03/clock":"./assets/room-clock-99921d08bf5b.webp","03/ribbon":"./assets/room-ribbon-c4cc24e91f19.webp","04":"./assets/room-flowers-625f248e3b86.webp","04/flowers":"./assets/room-flowers-625f248e3b86.webp","04/purple-vase":"./assets/room-purple-vase-882693b766e6.webp","04/mangoes":"./assets/room-mangoes-c6919ee5698a.webp","04/blue-lamp":"./assets/room-blue-lamp-7e89e8361aad.webp","04/distance":"./assets/room-distance-a4fbbcc43884.webp"}[route]
+        if (!route || typeof cover === 'string') {
+          const scene = route ? "./assets/rooms-D2y0hL5k.js" : "./assets/veranda-8V1Jlmux.js"
+          for (const src of ["./assets/three-DoIvs64f.js", scene]) {
+            const link = document.createElement('link')
+            link.rel = 'modulepreload'
+            link.href = src
+            document.head.append(link)
+          }
+          if (typeof cover === 'string') new Image().src = cover
+        }
+      }</script>
     <link rel="preload" href="./fonts/dm-sans-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link
       rel="preload"
@@ -14,9 +41,10 @@
       type="font/woff2"
       crossorigin
     />
-    <script type="module" crossorigin src="./assets/index-D4jP_aDB.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/layout-DKK_IlJO.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-8EUEMytx.css">
+    <script type="module" crossorigin src="./assets/index-B6XUiuaq.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/layout-TYZXQrK4.js">
+    <link rel="modulepreload" crossorigin href="./assets/images-ByzHGwRk.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DL6x9Ob6.css">
   </head>
   <body>
     <main id="museum" data-room="home">
